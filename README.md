@@ -65,10 +65,10 @@ Support to add 5000+ cities, easily check time, sun events, and hourly weather f
 
 <br/>  
 
-## Github Stats  
+<!-- ## Github Stats  
 <table width="100%"><tr>
 <td><img src="https://github-readme-stats.vercel.app/api?username=HanryYu&show_icons=true&count_private=true&hide_border=true" width="100%" /></td>
 <td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hanryyu&hide_border=true&layout=compact" width="100%" /></td>
 </tr></table>
 
-<br/>  
+<br/>   -->
