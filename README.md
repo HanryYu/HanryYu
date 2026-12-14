@@ -15,7 +15,23 @@
 
 <br/>  
 
-## My New iOS App
+## My Apps
+
+### WhisperPal - Local-first meeting transcription for macOS
+
+Record online meetings without a bot and transcribe them locally on your Mac, completely free. Supports cloud ASR and connects your transcripts to Claude, ChatGPT, Cursor, and other AI agents via MCP.
+
+<div align="center">
+  <img src="https://github.com/HanryYu/HanryYu/blob/master/whisperpal.png?raw=true" align="center" alt="WhisperPal screenshot" width="600" />
+</div>
+
+<div align="center">
+
+[**Visit whisperpal.app**](https://whisperpal.app) · [**Download for Mac**](https://whisperpal.app/download)
+
+</div>
+
+<br/>
 
 ### ScapeTZ - A modern, simple, powerful world clock converter
 
